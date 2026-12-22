@@ -8,7 +8,7 @@ spec:
       image: rkalluru/learnk8s:init-container-html-generator
       volumeMounts:
         - name: empty-dir
-          mountPath: /opt
+          mountPath: /mnt/html
   containers:
     - name: nginx
       image: nginx
