@@ -1,0 +1,48 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-01
+  label:
+    app: frontend
+spec:
+  containers:
+    - name: test
+      image: #image
+      volumeMounts:
+        - name: empty-dir
+          mountPath: /opt
+      port:
+        portContainer: 80
+
+    - name: nginx02
+      image: nginx:1.31
+      volumeMounts:
+        - name: empty-dir
+          mountPath: /usr/share/nginx/html
+
+      port:
+        portContainer: 80
+
+---
+apiVersion: v1
+kind: Pod
+metadata:
+  name: pod-02
+  labels:
+    app: frontend
+spec:
+  containers:
+    - name: test2
+      image: #image
+  volumes:
+    name: empty-dir
+    path: in test2 container which place we want keep
+
+
+volumes:
+  - name:
+    emptyDir: {}
+
+
+
+
