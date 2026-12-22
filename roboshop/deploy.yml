@@ -168,6 +168,9 @@ spec:
       containers:
         - name: schema
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/schema-load
+          envFrom:
+            - configMapRef:
+                name: catalogue
       restartPolicy: Never
   backoffLimit: 0
 ---
@@ -181,6 +184,9 @@ spec:
       containers:
         - name: pi
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/schema-load
+          envFrom:
+            - configMapRef:
+                name: shipping
       restartPolicy: Never
   backoffLimit: 0
 ---
@@ -194,6 +200,9 @@ spec:
       containers:
         - name: pi
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/schema-load
+          envFrom:
+            - configMapRef:
+                name: shipping
       restartPolicy: Never
   backoffLimit: 0
 ---
@@ -207,5 +216,8 @@ spec:
       containers:
         - name: pi
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/schema-load
+          envFrom:
+            - configMapRef:
+                name: shipping
       restartPolicy: Never
   backoffLimit: 0
