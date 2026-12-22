@@ -20,6 +20,9 @@ spec:
       containers:
         - name: frontend
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/frontend
+          envFrom:
+            - configMapRef:
+                name: frontend
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -43,6 +46,9 @@ spec:
       containers:
         - name: cart
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/cart
+          envFrom:
+            - configMapRef:
+                name: cart
 
 ---
 
@@ -68,6 +74,9 @@ spec:
       containers:
         - name: catalogue
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/catalogue
+          envFrom:
+            - configMapRef:
+                name: catalogue
 
 ---
 apiVersion: apps/v1
@@ -92,6 +101,9 @@ spec:
       containers:
         - name: shipping
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/shipping
+          envFrom:
+            - configMapRef:
+                name: shipping
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -115,6 +127,9 @@ spec:
       containers:
         - name: payment
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/payment
+          envFrom:
+            - configMapRef:
+                name: payment
 
 ---
 apiVersion: apps/v1
@@ -139,6 +154,9 @@ spec:
       containers:
         - name: user
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/user
+          envFrom:
+            - configMapRef:
+                name: user
 ---
 apiVersion: batch/v1
 kind: Job
