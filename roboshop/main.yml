@@ -1,10 +1,11 @@
-apiVersion: v1
+apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: frontend
   labels:
     project: roboshop
     app: frontend
+spec:
   replicas: 1
   selector:
     matchLabels:
@@ -20,13 +21,14 @@ metadata:
         - name: frontend
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/frontend
 ---
-apiVersion: v1
+apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: cart
   labels:
     project: roboshop
     app: cart
+spec:
   replicas: 1
   selector:
     matchLabels:
@@ -44,13 +46,14 @@ metadata:
 
 ---
 
-apiVersion: v1
+apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: catalogue
   labels:
     project: roboshop
     app: catalogue
+spec:
   replicas: 1
   selector:
     matchLabels:
@@ -67,13 +70,14 @@ metadata:
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/catalogue
 
 ---
-apiVersion: v1
+apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: shipping
   labels:
     project: roboshop
     app: shipping
+spec:
   replicas: 1
   selector:
     matchLabels:
@@ -89,13 +93,14 @@ metadata:
         - name: shipping
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/shipping
 ---
-apiVersion: v1
+apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: payment
   labels:
     project: roboshop
     app: payment
+spec:
   replicas: 1
   selector:
     matchLabels:
@@ -112,13 +117,14 @@ metadata:
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/payment
 
 ---
-apiVersion: v1
+apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: user
   labels:
     project: roboshop
     app: user
+spec:
   replicas: 1
   selector:
     matchLabels:
