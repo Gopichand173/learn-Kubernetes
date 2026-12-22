@@ -134,7 +134,7 @@ metadata:
         - name: user
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/user
 ---
-apiVersion: v1
+apiVersion: batch/v1
 kind: Job
 metadata:
   name: catalogue-schema
