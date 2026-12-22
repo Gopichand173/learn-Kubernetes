@@ -1,4 +1,4 @@
-apiVersion: apps/v1
+apiVersion: v1
 kind: Deployment
 metadata:
   name: frontend
@@ -20,7 +20,7 @@ metadata:
         - name: frontend
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/frontend
 ---
-apiVersion: apps/v1
+apiVersion: v1
 kind: Deployment
 metadata:
   name: cart
@@ -44,7 +44,7 @@ metadata:
 
 ---
 
-apiVersion: apps/v1
+apiVersion: v1
 kind: Deployment
 metadata:
   name: catalogue
@@ -67,7 +67,7 @@ metadata:
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/catalogue
 
 ---
-apiVersion: apps/v1
+apiVersion: v1
 kind: Deployment
 metadata:
   name: shipping
@@ -89,7 +89,7 @@ metadata:
         - name: shipping
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/shipping
 ---
-apiVersion: apps/v1
+apiVersion: v1
 kind: Deployment
 metadata:
   name: payment
@@ -112,7 +112,7 @@ metadata:
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/payment
 
 ---
-apiVersion: apps/v1
+apiVersion: v1
 kind: Deployment
 metadata:
   name: user
@@ -134,7 +134,7 @@ metadata:
         - name: user
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/user
 ---
-apiVersion: batch/v1
+apiVersion: v1
 kind: Job
 metadata:
   name: catalogue-schema
