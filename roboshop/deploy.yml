@@ -184,6 +184,9 @@ spec:
       containers:
         - name: pi
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/schema-load
+          env:
+            - name: SCHEMA_FILE
+              value: db/app-user.sql
           envFrom:
             - configMapRef:
                 name: shipping
@@ -200,6 +203,9 @@ spec:
       containers:
         - name: pi
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/schema-load
+          env:
+            - name: SCHEMA_FILE
+              value: db/app-user.sql
           envFrom:
             - configMapRef:
                 name: shipping
@@ -216,6 +222,9 @@ spec:
       containers:
         - name: pi
           image: public.ecr.aws/w8x4g9h7/roboshop-v3/schema-load
+          env:
+            - name: SCHEMA_FILE
+              value: db/app-user.sql
           envFrom:
             - configMapRef:
                 name: shipping
