@@ -5,7 +5,7 @@ metadata:
 spec:
   initContainers:
     - name: test
-      image: rkalluru/learnk8s:rhel9-bare
+      image: rkalluru/learnk8s:init-container-html-generator
       volumeMounts:
         - name: empty-dir
           mountPath: /opt
