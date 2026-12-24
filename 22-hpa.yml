@@ -15,7 +15,7 @@ spec:
       containers:
         - name: hpa
           image: rkalluru/hpa
-          imagePullPolicy: Always
+          imagePullPolicy: Always  #always pulls latest image
           resources:
             requests:
               memory: "64Mi"
