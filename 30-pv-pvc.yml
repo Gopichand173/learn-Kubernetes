@@ -9,7 +9,7 @@ spec:
     - ReadWriteOnce
   persistentVolumeReclaimPolicy: Delete
   awsElasticBlockStore:
-    volumeID: vol-0f78d7d35309a543a
+    volumeID: vol-0dfa8a0258a975b9b
     fsType: ext4
 ---
 apiVersion: v1
